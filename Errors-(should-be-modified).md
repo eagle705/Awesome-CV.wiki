@@ -1,0 +1,1 @@
+- https://github.com/jbelsky/Awesome-CV/commit/7e85717203323e7cb8b3ce4e1e84a7609c416f5d
